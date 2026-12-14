@@ -1,0 +1,27 @@
+﻿分组,位号或用途,采购型号或检索词,单台用量,单位,立创料号,下单或试装条件,商品或规格参考
+主控,ESP-U1 / ESP-U2,ESP32-WROOM-32 DevKit V1 30Pin Type-C,1,块,,双排各15针排距25.40 mm / 4 MB Flash / USB供电时VIN能带负载输出5V / 对照孔位图逐脚确认,../../source-materials/upstream/aircube/Images/aircube-part-nodemcu32s.png
+显示,EINK-P1,1.54寸 IPS LCD ST7789V 240×240 SPI 8P,1,块,,3.3V / GND VCC SCL SDA RES DC CS BL / 选BL悬空默认亮的成品板 / 核对下方螺孔与支柱,../../source-materials/upstream/aircube/Images/aircube-part-lcd.png
+温湿度,BME280-P1,SHT31-DIS I2C 4P 2.54mm 带排针模块,1,块,,3.3V / 0x44 / VCC GND SCL SDA / 确认感测面外露且能从壳侧插入,https://admin.sensirion.com/media/documents/213E6A3B/63A5A569/Datasheet_SHT3x_DIS.pdf
+颗粒物,PMS-CN1,攀藤 G5 PMS5003 标准版 带线,1,只,,5V串口 / 50×38×21 mm / 确认附带8芯线 / 非S或ST版,https://shop.pimoroni.com/en-us/products/pms5003-particulate-matter-sensor-with-cable
+二氧化碳,CO2-H1 / CO2-H2,炜盛 MH-Z19C 插针版 400-5000ppm,1,只,,候选 / 两侧5+4针 / 核实4.9-5.1V负载供电和插针间距再买 / 可靠MH-Z19B库存可二选一,https://www.winsen-sensor.com/product/mh-z19c.html
+光照,BH1750-H1,GY-302 BH1750 5P 2.54mm 模块,1,块,,5V输入且总线上拉到3.3V / VCC GND SCL SDA ADDR / 地址0x23,../../source-materials/upstream/aircube/Images/aircube-part-bh1750.png
+触摸,BTN-U1 / BTN-U2,TTP223 单键电容触摸 红板 3P,2,块,,3.3V供电 / VCC OUT GND / 点动高电平 / 触摸面朝外,../../source-materials/upstream/aircube/Images/aircube-part-touch-sensor.png
+直排母,ESP-U1 / ESP-U2,KH-2.54FH-1X15P-H8.5,2,个,C2932676,单排15P 2.54mm 直插 高8.5mm,https://item.szlcsc.com/3278197.html
+直排母,EINK-P1,KH-2.54FH-1X8P-H8.5,1,个,C2905417,单排8P 2.54mm 直插 / 核对屏排针插深及支柱高度,https://item.szlcsc.com/3175191.html
+直排母,CO2-H1,KH-2.54FH-1X5P-H8.5,1,个,C2932671,单排5P 2.54mm 直插 / 与4P等高,https://item.szlcsc.com/3278192.html
+直排母,CO2-H2,KH-2.54FH-1X4P-H8.5,1,个,C2905415,单排4P 2.54mm 直插 / 与5P等高,https://item.szlcsc.com/3175189.html
+直排母,BTN-U1 / BTN-U2,HX PM-2.54-01-03-Z-H8.5,2,个,C42391633,单排3P 2.54mm 直插 / 确认与外壳间距,https://item.szlcsc.com/44326905.html
+弯排母,BME280-P1,A2541HWR-4P,1,个,C5252508,单排4P 2.54mm 弯插 / 背面最下4孔 / 确认插口能对准侧窗,https://item.szlcsc.com/5969765.html
+弯排母,BH1750-H1,A2541HWR-5P,1,个,C225513,单排5P 2.54mm 弯插 / 向上出线以配合顶窗,https://item.szlcsc.com/225796.html
+针座,PMS-CN1,DEALON 1.25-8A 直针座,1,个,C7424833,单排8P 间距1.25mm / 核对胶壳防呆与0.60mm钻孔 / 和线束配套,https://item.szlcsc.com/8412498.html
+线束,PMS5003到主板,1.25mm 8P 双头8芯线,1,根,,有随附线不重复买 / 板端8脚接传感器1脚 / 逐芯核对再上电,https://www.aqmd.gov/docs/default-source/aq-spec/resources-page/plantower-pms5003-manual_v2-3.pdf
+按需补料,未带针的模块,2.54mm 单排直针 1×40 可裁,1,条,,仅模块没配排针时补购 / 对照壳高确认针长,
+打样,主板,AirCube v1.3 双层 60×60mm,1,块,,模块孔位与供电确认后再打样 / 数量按板厂起订 / 板厚需核对结构,../../hardware/Gerber_AirCube-v1.3.zip
+打印,主壳,AirCube_LCD.stl,1,件,,LCD专用 / 按毫米原尺寸打印,../../mechanical/AirCube_LCD.stl
+打印,后盖,AirCube_Back.stl,1,件,,确认风道无遮挡,../../mechanical/AirCube_Back.stl
+打印,屏幕支柱,AirCube_LCD_Stand.stl,2,件,,单柱模型 / 两端偏心 / 先试摆再固定,../../mechanical/AirCube_LCD_Stand.stl
+紧固,主板与后盖,M2×5 沉头自攻螺丝,8,颗,,主板和后盖各4颗 / 先试锁避免撑裂,../../source-materials/upstream/aircube/Images/aircube-m2x5-screw.png
+紧固,屏幕与支柱,M2 短自攻螺丝,4,颗,,按两根支柱每端1颗备料 / 按屏板厚度和孔深选长度,
+按需补料,颗粒物模块固定,薄双面胶,1,份,,不得遮挡进出风口,
+供电,电源,稳压5V 2A USB电源,1,个,,建议规格 / 可复用 / 带载实测传感器端电压,
+供电,连接线,短USB数据线,1,根,,与开发板接口匹配 / 低压降 / 可用于USB烧录,

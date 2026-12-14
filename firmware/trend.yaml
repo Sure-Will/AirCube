@@ -1,0 +1,18 @@
+lambda: |-
+  it.print(8, 6, id(label_font), "${title}");
+  it.print(232, 6, id(label_font), id(muted), TextAlign::TOP_RIGHT, "${unit}");
+  float value = id(${reading}).state;
+  if (std::isfinite(value)) {
+    it.printf(8, 32, id(value_font), id(accent), "%.${digits}f", value);
+  } else {
+    it.print(8, 32, id(value_font), id(muted), "--");
+  }
+  it.graph(44, 80, id(${plot}), Color(57, 73, 92));
+  float high = id(${plot}).get_graph_limit_max();
+  float low = id(${plot}).get_graph_limit_min();
+  if (std::isfinite(high) && std::isfinite(low)) {
+    it.printf(40, 80, id(axis_font), id(muted), TextAlign::TOP_RIGHT, "%.0f", high);
+    it.printf(40, 204, id(axis_font), id(muted), TextAlign::BOTTOM_RIGHT, "%.0f", low);
+  }
+  it.print(44, 214, id(axis_font), id(muted), "-12h");
+  it.print(234, 214, id(axis_font), id(muted), TextAlign::TOP_RIGHT, "now");

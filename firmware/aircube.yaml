@@ -1,0 +1,88 @@
+# AirCube v1.3，离线装配检查和联网版共用这一份硬件定义。
+esphome:
+  name: aircube
+  friendly_name: AirCube
+  min_version: 2026.11.3
+
+esp32:
+  board: nodemcu-32s
+  cpu_frequency: 80MHz
+  framework:
+    type: esp-idf
+
+logger:
+
+packages:
+  lcd: !include display.yaml
+
+i2c:
+  sda: GPIO21
+  scl: GPIO22
+
+uart:
+  - id: uartco2
+    tx_pin: GPIO26
+    rx_pin: GPIO25
+    baud_rate: 9600
+  - id: uartpms
+    tx_pin: GPIO14
+    rx_pin: GPIO27
+    baud_rate: 9600
+
+spi:
+  clk_pin: GPIO18
+  mosi_pin: GPIO23
+
+sensor:
+  - platform: sht3xd
+    address: 0x44
+    update_interval: 10s
+    temperature:
+      id: sensor_temp
+      name: Temperature
+      # 部分驱动读失败时不发布新值。连续三个周期无更新即清除旧读数。
+      filters: &timeout_10s
+        - timeout: 30s
+    humidity:
+      id: sensor_hum
+      name: Humidity
+      filters: *timeout_10s
+
+  - platform: bh1750
+    id: bh1750lux
+    name: Illuminance
+    address: 0x23
+    update_interval: 10s
+
+  - platform: mhz19
+    uart_id: uartco2
+    update_interval: 10s
+    warmup_time: 180s
+    automatic_baseline_calibration: false
+    co2:
+      id: co2ppm
+      name: CO2
+      filters: *timeout_10s
+
+  - platform: pmsx003
+    type: PMSX003
+    uart_id: uartpms
+    update_interval: 30s
+    pm_1_0:
+      id: pm1
+      name: PM1
+      filters: &timeout_30s
+        - timeout: 90s
+    pm_2_5:
+      id: pm25
+      name: PM2.5
+      filters: *timeout_30s
+    pm_10_0:
+      id: pm10
+      name: PM10
+      filters: *timeout_30s
+
+  - platform: uptime
+    id: runtime_seconds
+    name: Uptime
+    update_interval: 60s
