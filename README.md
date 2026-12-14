@@ -14,9 +14,16 @@ AirCube 是一台基于 ESP32 的卧室环境监测站。目标是在 LCD 上显
 
 Mac 和 Windows 共用 [AirCube.code-workspace](AirCube.code-workspace)。从仓库根目录运行 `code AirCube.code-workspace`。按 [原生固件开发说明](firmware/esp-idf/README.md) 选择 ESP-IDF v5.5.6，在 VS Code 的 ESP-IDF 终端运行 `idf.py build`。目标是 NodeMCU-32S 使用的经典 ESP32。
 
+## Altium Designer 工程
+
+用 [AirCube.DsnWrk](hardware/AirCube.DsnWrk) 打开底板和主控板。只查看某块板时，打开对应的 `.PrjPcb`。两个工程均使用相对路径。
+
+- [Base-v1.3 底板](hardware/Base-v1.3/AirCube-Base-v1.3.PrjPcb) 关联原理图、PCB 和 [原版 PDF](hardware/Base-v1.3/Schematic_AirCube-v1.3.pdf)。嘉立创导出的两份可编辑文件仅保存在本机。首次从 Git 克隆后，按[底板说明](docs/hardware/v1.3.md#altium-designer-底板工程)补齐文件，或直接查看 PDF。
+- [S3-A0 主控板](hardware/S3-A0/AirCube-S3-A0.PrjPcb) 的工程和孔位草图都随 Git 同步。
+
 ## S3 主控替换板
 
-语音版保留 v1.3 底板，单独设计兼容原插座的 ESP32-S3 主控板。用 Altium Designer 打开 [S3 A0 主控板工程](hardware/AirCube-S3-A0.PrjPcb)，对照 [1:1 试摆图与引脚表](docs/assembly/AirCube-S3-fit-A0.pdf) 核对空间。A0 只有两排焊盘和器件预留区，尚未布线，不能打样。设计依据见 [S3 A0 硬件说明](docs/hardware/s3-a0.md)。
+语音版保留 v1.3 底板，单独设计兼容原插座的 ESP32-S3 主控板。对照 [1:1 试摆图与引脚表](docs/assembly/AirCube-S3-fit-A0.pdf) 核对空间。A0 只有两排焊盘和器件预留区，尚未布线，不能打样。设计依据见 [S3 A0 硬件说明](docs/hardware/s3-a0.md)。
 
 ## 复刻原版 v1.3
 
@@ -26,7 +33,7 @@ Mac 和 Windows 共用 [AirCube.code-workspace](AirCube.code-workspace)。从仓
 
 | 目录 | 内容 |
 | --- | --- |
-| [hardware/](hardware/) | v1.3 底板的 [PCB 正面](source-materials/upstream/aircube/Images/aircube-pcb-top.png)、[PCB 背面](source-materials/upstream/aircube/Images/aircube-pcb-bottom.png)、[原理图](hardware/Schematic_AirCube-v1.3.pdf)、[Gerber 制造包](hardware/Gerber_AirCube-v1.3.zip)和[嘉立创设计入口](https://oshwhub.com/wandaeda/aircube) |
+| [hardware/](hardware/) | v1.3 底板的 [PCB 正面](source-materials/upstream/aircube/Images/aircube-pcb-top.png)、[PCB 背面](source-materials/upstream/aircube/Images/aircube-pcb-bottom.png)、[原理图](hardware/Base-v1.3/Schematic_AirCube-v1.3.pdf)、[Gerber 制造包](hardware/Base-v1.3/Gerber_AirCube-v1.3.zip)和[嘉立创设计入口](https://oshwhub.com/wandaeda/aircube) |
 | [firmware/esp-idf/](firmware/esp-idf/) | 原生 ESP-IDF 工程、C/C++ 源码和主机测试 |
 | [firmware/](firmware/) 下的 YAML | ESPHome 验证版，离线入口为 [aircube.yaml](firmware/aircube.yaml)，联网入口为 [bedroom.example.yaml](firmware/bedroom.example.yaml) |
 | [mechanical/](mechanical/) | 结构工作副本。LCD 版打印主壳、后盖各 1 件和 LCD 支柱 2 件 |

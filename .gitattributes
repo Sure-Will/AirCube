@@ -3,6 +3,7 @@
 *.bat text eol=crlf
 *.cmd text eol=crlf
 *.PrjPcb text eol=crlf
+*.DsnWrk text eol=crlf
 
 *.pdf binary
 *.zip binary
@@ -10,6 +11,7 @@
 *.png binary
 *.ttf binary
 *.PcbDoc binary
+*.SchDoc binary
 
 # 以原始字节保存 GitHub 快照，包括脚本和字体。
 /source-materials/upstream/aircube/** -text

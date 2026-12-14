@@ -1,0 +1,8 @@
+[ProjectGroup]
+Version=1.0
+
+[Project1]
+ProjectPath=Base-v1.3\AirCube-Base-v1.3.PrjPcb
+
+[Project2]
+ProjectPath=S3-A0\AirCube-S3-A0.PrjPcb

@@ -16,7 +16,7 @@
 针座,PMS-CN1,DEALON 1.25-8A 直针座,1,个,C7424833,单排8P 间距1.25mm / 核对胶壳防呆与0.60mm钻孔 / 和线束配套,https://item.szlcsc.com/8412498.html
 线束,PMS5003到主板,1.25mm 8P 双头8芯线,1,根,,有随附线不重复买 / 板端8脚接传感器1脚 / 逐芯核对再上电,https://www.aqmd.gov/docs/default-source/aq-spec/resources-page/plantower-pms5003-manual_v2-3.pdf
 按需补料,未带针的模块,2.54mm 单排直针 1×40 可裁,1,条,,仅模块没配排针时补购 / 对照壳高确认针长,
-打样,主板,AirCube v1.3 双层 60×60mm,1,块,,模块孔位与供电确认后再打样 / 数量按板厂起订 / 板厚需核对结构,../../hardware/Gerber_AirCube-v1.3.zip
+打样,主板,AirCube v1.3 双层 60×60mm,1,块,,模块孔位与供电确认后再打样 / 数量按板厂起订 / 板厚需核对结构,../../hardware/Base-v1.3/Gerber_AirCube-v1.3.zip
 打印,主壳,AirCube_LCD.stl,1,件,,LCD专用 / 按毫米原尺寸打印,../../mechanical/AirCube_LCD.stl
 打印,后盖,AirCube_Back.stl,1,件,,确认风道无遮挡,../../mechanical/AirCube_Back.stl
 打印,屏幕支柱,AirCube_LCD_Stand.stl,2,件,,单柱模型 / 两端偏心 / 先试摆再固定,../../mechanical/AirCube_LCD_Stand.stl

@@ -4,3 +4,12 @@
 **/.esphome/
 **/secrets.yaml
 **/secrets.yml
+
+# 嘉立创导出的底板源文件只在本机使用，工程引用和上游 PDF、Gerber 随仓库同步。
+/hardware/Base-v1.3/*.[sS][cC][hH][dD][oO][cC]
+/hardware/Base-v1.3/*.[pP][cC][bB][dD][oO][cC]
+/hardware/**/History/
+/hardware/**/__Previews/
+/hardware/**/*.PrjPcbStructure
+/hardware/**/Project Logs for */
+/hardware/**/Project Outputs for */
