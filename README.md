@@ -1,12 +1,18 @@
 # AirCube 卧室环境监测站
 
-基于 [ohdarling/AirCube](https://github.com/ohdarling/AirCube) v1.3 复刻。ESP32 本地显示温湿度、颗粒物、CO₂ 和光照。联网版通过 Wi-Fi 和 MQTT TLS 上报，计划由自有服务器上的 Home Assistant 提供手机查看、长期历史和告警。
+AirCube 是一台基于 ESP32 的卧室环境监测站。目标是在 LCD 上显示温湿度、颗粒物、CO₂ 和光照，并通过 MQTT TLS 接入 Home Assistant，支持手机查看、历史曲线和告警。
 
-**主线采用原生 ESP-IDF C/C++，ESPHome 保留作装配对照。** Mac 和 Windows 共用 [AirCube.code-workspace](AirCube.code-workspace)。当前原生固件通过串口输出温湿度和光照，完整外设验证可使用 ESPHome 离线版。尚未采购、打板、上电或部署云服务。
+**主线采用原生 ESP-IDF C/C++，ESPHome 保留作装配对照。** 原生固件已实现 SHT31 温湿度和 BH1750 光照采集及串口输出。两套固件已在 Mac 上编译通过，Windows 构建、实物验收和云端部署尚未完成。
+
+## 致谢
+
+感谢 [ohdarling](https://github.com/ohdarling) 开源 [AirCube 空气检测站](https://github.com/ohdarling/AirCube)，分享原理图、PCB 制造文件、3D 打印外壳、ESPHome 固件和装配说明。本项目沿用原作的 v1.3 硬件设计，在此基础上开发原生 ESP-IDF 固件，并整理了采购清单和装配核对图。
+
+原作另见[嘉立创开源广场](https://oshwhub.com/wandaeda/aircube)。仓库保留了[上游快照与版本记录](source-materials/upstream/README.md)以及原作者的 [MIT 许可和版权声明](LICENSE)。随原作提供的 `Arial.ttf` 标有 The Monotype Corporation 的独立版权声明。
 
 ## 开发入口
 
-从仓库根目录运行 `code AirCube.code-workspace`。按 [原生固件开发说明](firmware/esp-idf/README.md) 选择 ESP-IDF v5.5.6，在 VS Code 的 ESP-IDF 终端运行 `idf.py build`。目标是 NodeMCU-32S 使用的经典 ESP32。
+Mac 和 Windows 共用 [AirCube.code-workspace](AirCube.code-workspace)。从仓库根目录运行 `code AirCube.code-workspace`。按 [原生固件开发说明](firmware/esp-idf/README.md) 选择 ESP-IDF v5.5.6，在 VS Code 的 ESP-IDF 终端运行 `idf.py build`。目标是 NodeMCU-32S 使用的经典 ESP32。
 
 ## 开始复刻
 
