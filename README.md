@@ -14,7 +14,11 @@ AirCube 是一台基于 ESP32 的卧室环境监测站。目标是在 LCD 上显
 
 Mac 和 Windows 共用 [AirCube.code-workspace](AirCube.code-workspace)。从仓库根目录运行 `code AirCube.code-workspace`。按 [原生固件开发说明](firmware/esp-idf/README.md) 选择 ESP-IDF v5.5.6，在 VS Code 的 ESP-IDF 终端运行 `idf.py build`。目标是 NodeMCU-32S 使用的经典 ESP32。
 
-## 开始复刻
+## S3 主控替换板
+
+语音版保留 v1.3 底板，单独设计兼容原插座的 ESP32-S3 主控板。先用 [AD 孔位草图](hardware/AirCube-S3-A0.PcbDoc) 和 [1:1 试摆图与引脚表](docs/assembly/AirCube-S3-fit-A0.pdf) 核对空间。A0 只有两排焊盘和器件预留区，尚未布线，不能打样。设计依据见 [S3 A0 硬件说明](docs/hardware/s3-a0.md)。
+
+## 复刻原版 v1.3
 
 1. 打开 [单台采购 BOM](docs/assembly/BOM.csv)。首批先核对 30 针 ESP32、8 针 SPI 屏及 CO₂ 插针版。SHT31 选 4 针转接板，PMS5003 要配线，触摸翻页需要两块 TTP223。
 2. 打印 [1:1 正反面孔位图](docs/assembly/AirCube-v1.3-fit.pdf)，核对主控排距、屏幕背光脚、CO₂ 供电和 I²C 电平。具体测试见 [v1.3 硬件检查](docs/hardware/v1.3.md)。
@@ -22,7 +26,7 @@ Mac 和 Windows 共用 [AirCube.code-workspace](AirCube.code-workspace)。从仓
 
 | 目录 | 内容 |
 | --- | --- |
-| [hardware/](hardware/) | [v1.3 原理图](hardware/Schematic_AirCube-v1.3.pdf) 和 [Gerber 制造包](hardware/Gerber_AirCube-v1.3.zip)。可编辑设计入口见 [嘉立创开源广场](https://oshwhub.com/wandaeda/aircube) |
+| [hardware/](hardware/) | v1.3 底板的 [PCB 正面](source-materials/upstream/aircube/Images/aircube-pcb-top.png)、[PCB 背面](source-materials/upstream/aircube/Images/aircube-pcb-bottom.png)、[原理图](hardware/Schematic_AirCube-v1.3.pdf)、[Gerber 制造包](hardware/Gerber_AirCube-v1.3.zip)和[嘉立创设计入口](https://oshwhub.com/wandaeda/aircube) |
 | [firmware/esp-idf/](firmware/esp-idf/) | 原生 ESP-IDF 工程、C/C++ 源码和主机测试 |
 | [firmware/](firmware/) 下的 YAML | ESPHome 验证版，离线入口为 [aircube.yaml](firmware/aircube.yaml)，联网入口为 [bedroom.example.yaml](firmware/bedroom.example.yaml) |
 | [mechanical/](mechanical/) | 结构工作副本。LCD 版打印主壳、后盖各 1 件和 LCD 支柱 2 件 |

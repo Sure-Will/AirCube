@@ -8,6 +8,7 @@
 *.stl binary
 *.png binary
 *.ttf binary
+*.PcbDoc binary
 
 # 以原始字节保存 GitHub 快照，包括脚本和字体。
 /source-materials/upstream/aircube/** -text
