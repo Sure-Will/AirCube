@@ -65,4 +65,4 @@ cmake --build private/native-tests --config Release
 ctest --test-dir private/native-tests -C Release --output-on-failure
 ```
 
-2026-12-14 已在 macOS arm64 上通过主机测试、ESP-IDF 命令行构建及 VS Code 扩展构建。Windows 构建和实物验收待验证。
+2026-12-14 已在 macOS arm64 和 Windows 11 上通过主机测试、ESP-IDF 命令行构建及 VS Code 扩展构建。实物验收仍待完成。
