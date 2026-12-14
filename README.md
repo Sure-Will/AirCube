@@ -2,20 +2,25 @@
 
 基于 [ohdarling/AirCube](https://github.com/ohdarling/AirCube) v1.3 复刻。ESP32 本地显示温湿度、颗粒物、CO₂ 和光照。联网版通过 Wi-Fi 和 MQTT TLS 上报，计划由自有服务器上的 Home Assistant 提供手机查看、长期历史和告警。
 
-**当前建议先确认模块，再用原版 PCB 小批打样。** 两版固件已在 Mac 上编译通过。尚未采购、打板、上电或部署云服务。
+**主线采用原生 ESP-IDF C/C++，ESPHome 保留作装配对照。** Mac 和 Windows 共用 [AirCube.code-workspace](AirCube.code-workspace)。当前原生固件通过串口输出温湿度和光照，完整外设验证可使用 ESPHome 离线版。尚未采购、打板、上电或部署云服务。
+
+## 开发入口
+
+从仓库根目录运行 `code AirCube.code-workspace`。按 [原生固件开发说明](firmware/esp-idf/README.md) 选择 ESP-IDF v5.5.6，在 VS Code 的 ESP-IDF 终端运行 `idf.py build`。目标是 NodeMCU-32S 使用的经典 ESP32。
 
 ## 开始复刻
 
 1. 打开 [单台采购 BOM](docs/assembly/BOM.csv)。首批先核对 30 针 ESP32、8 针 SPI 屏及 CO₂ 插针版。SHT31 选 4 针转接板，PMS5003 要配线，触摸翻页需要两块 TTP223。
 2. 打印 [1:1 正反面孔位图](docs/assembly/AirCube-v1.3-fit.pdf)，核对主控排距、屏幕背光脚、CO₂ 供电和 I²C 电平。具体测试见 [v1.3 硬件检查](docs/hardware/v1.3.md)。
-3. 按 [编译与装配验收](docs/firmware/README.md) 先验证离线版。确认模块工作后再配置联网版，联调 Home Assistant。
+3. 按 [ESPHome 编译与装配验收](docs/firmware/README.md) 先验证全套外设，再用原生固件对照两颗 I²C 传感器的读数。两套固件分别烧录。
 
 | 目录 | 内容 |
 | --- | --- |
 | [hardware/](hardware/) | [v1.3 原理图](hardware/Schematic_AirCube-v1.3.pdf) 和 [Gerber 制造包](hardware/Gerber_AirCube-v1.3.zip)。可编辑设计入口见 [嘉立创开源广场](https://oshwhub.com/wandaeda/aircube) |
-| [firmware/](firmware/) | ESPHome 工作版，离线入口为 [aircube.yaml](firmware/aircube.yaml)，联网入口为 [bedroom.example.yaml](firmware/bedroom.example.yaml) |
+| [firmware/esp-idf/](firmware/esp-idf/) | 原生 ESP-IDF 工程、C/C++ 源码和主机测试 |
+| [firmware/](firmware/) 下的 YAML | ESPHome 验证版，离线入口为 [aircube.yaml](firmware/aircube.yaml)，联网入口为 [bedroom.example.yaml](firmware/bedroom.example.yaml) |
 | [mechanical/](mechanical/) | 结构工作副本。LCD 版打印主壳、后盖各 1 件和 LCD 支柱 2 件 |
-| [source-materials/upstream/](source-materials/upstream/) | 只作对照的 61 个原版文件、来源与许可。当前工作版使用其中的 Arial 字体副本 |
+| [source-materials/upstream/](source-materials/upstream/) | 只作对照的 61 个原版文件、来源与许可。ESPHome 使用其中的 Arial 字体副本 |
 | [docs/](docs/) | 采购、硬件核对及固件验证说明 |
 | `private/` | 本机配置、凭据、开发环境、编译产物及日志，Git 忽略 |
 

@@ -1,0 +1,30 @@
+{
+  "folders": [
+    { "name": "AirCube", "path": "firmware/esp-idf" }
+  ],
+  "settings": {
+    "idf.extensionActivationMode": "always",
+    "idf.flashType": "UART",
+    "cmake.configureOnOpen": false,
+    "cmake.configureOnEdit": false,
+    "cmake.automaticReconfigure": false,
+    "cmake.options.advanced": {
+      "build": { "statusBarVisibility": "hidden" },
+      "launch": { "statusBarVisibility": "hidden" },
+      "debug": { "statusBarVisibility": "hidden" }
+    },
+    "stm32cube-ide-build-cmake.ignoreCubeProjectDiscovery": true,
+    "stm32cube-ide-build-cmake.intellisense.enableAutomaticConfiguration": false,
+    "stm32cube-ide-clangd.enable": false,
+    "C_Cpp.intelliSenseEngine": "default",
+    "C_Cpp.default.compileCommands": [
+      "${workspaceFolder}/build/compile_commands.json"
+    ]
+  },
+  "extensions": {
+    "recommendations": [
+      "espressif.esp-idf-extension",
+      "ms-vscode.cpptools"
+    ]
+  }
+}
