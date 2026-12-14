@@ -40,7 +40,7 @@ Mac 和 Windows 共用 [AirCube.code-workspace](AirCube.code-workspace)。从仓
 | [firmware/](firmware/) 下的 YAML | ESPHome 验证版，离线入口为 [aircube.yaml](firmware/aircube.yaml)，联网入口为 [bedroom.example.yaml](firmware/bedroom.example.yaml) |
 | [mechanical/](mechanical/) | 结构工作副本。LCD 版打印主壳、后盖各 1 件和 LCD 支柱 2 件 |
 | [source-materials/upstream/](source-materials/upstream/) | 只作对照的 61 个原版文件、来源与许可。ESPHome 使用其中的 Arial 字体副本 |
-| [docs/](docs/) | 采购、硬件核对及固件验证说明 |
+| [docs/](docs/) | 采购、硬件核对及固件验证说明。[docs/references/esp32-s3/](docs/references/esp32-s3/) 存放画 S3 主控板时对照的乐鑫手册和参考原理图 |
 | `private/` | 本机配置、凭据、开发环境、编译产物及日志，Git 忽略 |
 
 ## 采购依据
