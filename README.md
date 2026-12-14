@@ -16,7 +16,7 @@ Mac 和 Windows 共用 [AirCube.code-workspace](AirCube.code-workspace)。从仓
 
 ## S3 主控替换板
 
-语音版保留 v1.3 底板，单独设计兼容原插座的 ESP32-S3 主控板。先用 [AD 孔位草图](hardware/AirCube-S3-A0.PcbDoc) 和 [1:1 试摆图与引脚表](docs/assembly/AirCube-S3-fit-A0.pdf) 核对空间。A0 只有两排焊盘和器件预留区，尚未布线，不能打样。设计依据见 [S3 A0 硬件说明](docs/hardware/s3-a0.md)。
+语音版保留 v1.3 底板，单独设计兼容原插座的 ESP32-S3 主控板。用 Altium Designer 打开 [S3 A0 主控板工程](hardware/AirCube-S3-A0.PrjPcb)，对照 [1:1 试摆图与引脚表](docs/assembly/AirCube-S3-fit-A0.pdf) 核对空间。A0 只有两排焊盘和器件预留区，尚未布线，不能打样。设计依据见 [S3 A0 硬件说明](docs/hardware/s3-a0.md)。
 
 ## 复刻原版 v1.3
 
