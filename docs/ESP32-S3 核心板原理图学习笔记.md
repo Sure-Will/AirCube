@@ -1,5 +1,7 @@
 # ESP32-S3 核心板原理图学习笔记
 
+对照阅读：[AirCube v1.3 底板原理图学习笔记](AirCube%20v1.3%20底板原理图学习笔记.md)，记录原版 30 针 ESP32 的 I²C、SPI 接线和读图进度。
+
 ## 一、ESP32-S3 主控与供电
 
 ![ESP32-S3 主控与供电](esp32-s3-notes-assets/ESP32-S3-主控与供电.png)
