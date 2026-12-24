@@ -5,11 +5,13 @@
 **/secrets.yaml
 **/secrets.yml
 
-# 嘉立创导出的底板源文件只在本机使用，工程引用和上游 PDF、Gerber 随仓库同步。
+# v1.3 底板的 AD 导出件和嘉立创标准版原包只保存在本机。
 /hardware/Base-v1.3/*.[sS][cC][hH][dD][oO][cC]
 /hardware/Base-v1.3/*.[pP][cC][bB][dD][oO][cC]
 /hardware/LCEDA/Base-v1.3/Standard/
-/hardware/LCEDA/Base-v1.3/Pro/
+/hardware/LCEDA/Base-v1.3/Pro/*
+!/hardware/LCEDA/Base-v1.3/Pro/AirCube-Base-v1.3-LCEDA/
+/hardware/LCEDA/Base-v1.3/Pro/AirCube-Base-v1.3-LCEDA/eprj3-intro.md
 /hardware/**/History/
 /hardware/**/__Previews/
 /hardware/**/*.PrjPcbStructure

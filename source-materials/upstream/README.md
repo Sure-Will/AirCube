@@ -9,4 +9,4 @@
 
 在仓库根目录运行 `git rev-parse HEAD:source-materials/upstream/aircube` 可对照目录树哈希，覆盖路径、文件内容和执行位。原版脚本会生成配置，日常编译请使用 [工作版固件](../../firmware/)。
 
-[嘉立创开源广场的项目页](https://oshwhub.com/wandaeda/aircube) 另标注 CERN Open Hardware License，提供「打开设计图」入口。上游快照只包含 GitHub 提交内的文件。[底板工作目录](../../hardware/Base-v1.3/) 保存原理图 PDF、制造包和本项目整理的 AD 工程引用。嘉立创导出的原理图和 PCB 仅供本机使用，文件名及核对记录见[底板说明](../../docs/hardware/v1.3.md#altium-designer-底板工程)。
+[嘉立创开源广场的项目页](https://oshwhub.com/wandaeda/aircube) 另标注 CERN Open Hardware License，提供「打开设计图」入口。上游快照只包含 GitHub 提交内的文件。由标准版工程转换的[嘉立创 EDA 专业版工程](../../hardware/LCEDA/Base-v1.3/README.md)单独随仓库同步。[底板工作目录](../../hardware/Base-v1.3/) 保存原理图 PDF、制造包和本项目整理的 AD 工程引用。嘉立创导出的 AD 原理图和 PCB 仅供本机使用，文件名及核对记录见[底板说明](../../docs/hardware/v1.3.md#altium-designer-底板工程)。

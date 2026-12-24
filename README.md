@@ -16,7 +16,7 @@ Mac 和 Windows 共用 [AirCube.code-workspace](AirCube.code-workspace)。从仓
 
 ## 嘉立创 EDA 工程
 
-[Base-v1.3 底板](hardware/LCEDA/Base-v1.3/README.md) 与下方 AD 工程对应同一块 30 针 ESP32 底板。标准版下载包存放在 `hardware/LCEDA/Base-v1.3/Standard/`，专业版工作工程存放在同级的 `Pro/`。两者只保存在本机。
+用嘉立创 EDA 专业版打开 [AirCube-Base-v1.3-LCEDA.eprj3](hardware/LCEDA/Base-v1.3/Pro/AirCube-Base-v1.3-LCEDA/AirCube-Base-v1.3-LCEDA.eprj3)。该工程随 Git 同步，与下方 AD 工程对应同一块 30 针 ESP32 底板。标准版下载包只保存在本机，详见[工程说明](hardware/LCEDA/Base-v1.3/README.md)。
 
 ## Altium Designer 工程
 
