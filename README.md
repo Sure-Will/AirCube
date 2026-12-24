@@ -14,6 +14,10 @@ AirCube 是一台基于 ESP32 的卧室环境监测站。目标是在 LCD 上显
 
 Mac 和 Windows 共用 [AirCube.code-workspace](AirCube.code-workspace)。从仓库根目录运行 `code AirCube.code-workspace`。按 [原生固件开发说明](firmware/esp-idf/README.md) 选择 ESP-IDF v5.5.6，在 VS Code 的 ESP-IDF 终端运行 `idf.py build`。目标是 NodeMCU-32S 使用的经典 ESP32。
 
+## 嘉立创 EDA 工程
+
+[Base-v1.3 底板](hardware/LCEDA/Base-v1.3/README.md) 与下方 AD 工程对应同一块 30 针 ESP32 底板。标准版下载包存放在 `hardware/LCEDA/Base-v1.3/Standard/`，专业版工作工程存放在同级的 `Pro/`。两者只保存在本机。
+
 ## Altium Designer 工程
 
 用 [AirCube.DsnWrk](hardware/AirCube.DsnWrk) 打开底板和主控板。只查看某块板时，打开对应的 `.PrjPcb`。两个工程均使用相对路径。
